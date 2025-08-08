@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "123",
+      "name": "ganesh",
+      "email": "ganesh@gmail.com",
+      "password": "12345",
+      "Role": "Public",
+      "isActive": true
+    },
+    {
+      "id": "9a3c",
+      "email": "ganesh12@gmail.com",
+      "password": "123",
+      "fullname": "Ganesh",
+      "role": "admin",
+      "isActive": true
+    } 
+  ]
+}

@@ -1,0 +1,32 @@
+.rice-footer {
+background: black;
+
+}
+/* Footer.css */
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #333;
+  text-decoration: none;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.social-icons a:hover {
+  background-color: #28a745; /* Green hover or change to your brand color */
+  color: white;
+  transform: translateY(-3px);
+}
+
+.social-icons {
+  gap: 10px;
+  display: flex;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,10 @@
+.contact-section {
+  background-image: url('src/assets/contact.jpg');
+  background-size: cover;         
+  background-position: center;    
+  background-repeat: no-repeat;   
+
+}
+.contact-us{
+  margin-top: 100px;
+}
